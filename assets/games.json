@@ -1,0 +1,162 @@
+[
+    {
+      "id": 1,
+      "name": "The Witcher 3: Wild Hunt",
+      "genre": "RPG",
+      "year": 2015,
+      "price": 39.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Cyberpunk 2077",
+      "genre": "Action RPG",
+      "year": 2020,
+      "price": 59.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Elden Ring",
+      "genre": "Action RPG",
+      "year": 2022,
+      "price": 59.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Grand Theft Auto V",
+      "genre": "Action-Adventure",
+      "year": 2015,
+      "price": 29.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png"
+    },
+    {
+      "id": 5,
+      "name": "Red Dead Redemption 2",
+      "genre": "Action-Adventure",
+      "year": 2019,
+      "price": 59.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Counter-Strike 2",
+      "genre": "FPS",
+      "year": 2023,
+      "price": 0.00,
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f2/CS2_Cover_Art.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Dota 2",
+      "genre": "MOBA",
+      "year": 2013,
+      "price": 0.00,
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/8a/Dota_2_logo.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Minecraft",
+      "genre": "Sandbox",
+      "year": 2011,
+      "price": 26.95,
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/51/Minecraft_cover.png"
+    },
+    {
+      "id": 9,
+      "name": "Terraria",
+      "genre": "Sandbox",
+      "year": 2011,
+      "price": 9.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/16/Terraria_artwork.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Stardew Valley",
+      "genre": "Simulation",
+      "year": 2016,
+      "price": 14.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/Stardew_Valley_cover_art.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Hades",
+      "genre": "Roguelike",
+      "year": 2020,
+      "price": 24.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/8e/Hades_cover_art.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Disco Elysium",
+      "genre": "RPG",
+      "year": 2019,
+      "price": 39.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/18/Disco_Elysium_cover_art.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Half-Life: Alyx",
+      "genre": "VR FPS",
+      "year": 2020,
+      "price": 59.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/11/Half-Life_Alyx_cover.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Portal 2",
+      "genre": "Puzzle",
+      "year": 2011,
+      "price": 9.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/5f/Portal2cover.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Baldur's Gate 3",
+      "genre": "RPG",
+      "year": 2023,
+      "price": 59.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/12/Baldur%27s_Gate_3_cover_art.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Starfield",
+      "genre": "Action RPG",
+      "year": 2023,
+      "price": 69.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/9f/Starfield_cover_art.jpg"
+    },
+    {
+      "id": 17,
+      "name": "God of War",
+      "genre": "Action-Adventure",
+      "year": 2022,
+      "price": 49.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/2a/God_of_War_%282018%29_cover.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Resident Evil 4 Remake",
+      "genre": "Survival Horror",
+      "year": 2023,
+      "price": 59.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/db/Resident_Evil_4_remake_cover_art.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Hollow Knight",
+      "genre": "Metroidvania",
+      "year": 2017,
+      "price": 14.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/04/Hollow_Knight_first_cover_art.webp"
+    },
+    {
+      "id": 20,
+      "name": "Valheim",
+      "genre": "Survival",
+      "year": 2021,
+      "price": 19.99,
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/37/Valheim_cover_art.jpg"
+    }
+  ]
